@@ -1,6 +1,6 @@
 // Generated at build time. Do not edit.
-const CACHE = 'sky-counter-85e9bbd4e99e';
-const FILES = ["./","index.html","assets/index-BYN_8Swp.js","assets/index-DI_5kved.css","icons/icon-180.png","icons/icon-192.png","icons/icon-512.png","manifest.webmanifest"];
+const CACHE = 'sky-counter-14a600e36f13';
+const FILES = ["./","index.html","assets/index-CzMCu0Fz.js","assets/index-DI_5kved.css","icons/icon-180.png","icons/icon-192.png","icons/icon-512.png","manifest.webmanifest"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
