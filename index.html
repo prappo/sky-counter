@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Sky Counter" />
+    <meta name="theme-color" content="#2f8fff" />
+    <title>Sky Counter</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icons/icon-180.png" />
+    <link rel="icon" type="image/png" href="./icons/icon-192.png" />
+    <script type="module" crossorigin src="./assets/index-BYN_8Swp.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DI_5kved.css">
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+
+    <div id="hud">
+      <div id="slots"></div>
+      <div id="bigNumber"></div>
+    </div>
+
+    <button id="musicBtn" aria-label="Music on or off">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path class="note" d="M9 17.5V5.2l10-2v11.3" />
+        <circle class="note-head" cx="6.6" cy="17.6" r="2.6" />
+        <circle class="note-head" cx="16.6" cy="14.6" r="2.6" />
+        <path class="slash" d="M4 3.5l16 17" />
+      </svg>
+    </button>
+
+    <div id="start">
+      <h1>Sky Counter</h1>
+      <button id="playBtn" aria-label="Play">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="6,3 21,12 6,21" /></svg>
+      </button>
+    </div>
+
+  </body>
+</html>
